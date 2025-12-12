@@ -27,8 +27,16 @@ Accommosem is a professional PHP accommodation booking platform with a guest boo
 ## Screenshots
 
 ![Home - Rooms listing]
-<img width="800" height="600" alt="localhost_accommo_Accommosem-4_tusharwork_index php (1)" src="https://github.com/user-attachments/assets/e902dfbc-2113-40d9-8c93-207c8f80e57a" />
+<img width="1000" height="500" alt="localhost_accommo_Accommosem-4_tusharwork_index php (1)" src="https://github.com/user-attachments/assets/e902dfbc-2113-40d9-8c93-207c8f80e57a" />
 
-![Room details](docs/screenshots/room-details.png)
-![Booking flow](docs/screenshots/booking-flow.png)
+![Room details]
+<img width="1000" height="500" alt="localhost_accommo_Accommosem-4_tusharwork_room_details php_id=2" src="https://github.com/user-attachments/assets/c5a0b42b-a8fd-4061-9d5c-456eb3a9130d" />
+
+![Booking flow]
+<img width="1000" height="500" alt="localhost_accommo_Accommosem-4_tusharwork_confirm_booking php_id=2" src="https://github.com/user-attachments/assets/012b1603-865e-4a37-95c7-cdc5d69b6acd" />
+<img width="1000" height="500" alt="localhost_accommo_Accommosem-4_tusharwork_confirm_booking php_id=2 (1)" src="https://github.com/user-attachments/assets/b7c0a551-214b-40a7-8857-aebcd3a205b1" />
+<img width="1000" height="500" alt="localhost_accommo_Accommosem-4_tusharwork_pay_status php_order=ORD_107318740" src="https://github.com/user-attachments/assets/66f38746-0beb-440f-a3ba-edfae5721194" />
+
+
+
 ![Admin dashboard](docs/screenshots/admin-dashboard.png)
