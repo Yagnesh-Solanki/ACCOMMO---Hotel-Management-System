@@ -1,6 +1,6 @@
-# 🏨 Accommosem
+# 🏨 Accommo
 
-> A professional PHP accommodation booking platform with guest booking flow, administrative dashboard, PDF invoice generation, PayTM and Razorpay payment support, and SendGrid email notifications. Built for XAMPP/Apache + MySQL, suitable for small hotels, B&Bs, and guesthouses.
+> A professional PHP accommodation booking platform with guest booking flow, administrative dashboard, PDF invoice generation, Razorpay payment support, and SendGrid email notifications. Built for XAMPP/Apache + MySQL, suitable for small hotels, B&Bs, and guesthouses.
 
 ---
 
@@ -38,20 +38,26 @@
 ---
 
 ## Screenshots
-
+---
 **Home - Rooms listing**
+---
 <img width="1000" height="500" alt="localhost_accommo_Accommosem-4_tusharwork_index php (1)" src="https://github.com/user-attachments/assets/e902dfbc-2113-40d9-8c93-207c8f80e57a" />
 
+---
 **Room details**
+---
 <img width="1000" height="500" alt="localhost_accommo_Accommosem-4_tusharwork_room_details php_id=2" src="https://github.com/user-attachments/assets/c5a0b42b-a8fd-4061-9d5c-456eb3a9130d" />
 
+---
 **Booking flow**
+---
 <img width="1000" height="500" alt="localhost_accommo_Accommosem-4_tusharwork_confirm_booking php_id=2" src="https://github.com/user-attachments/assets/012b1603-865e-4a37-95c7-cdc5d69b6acd" />
 <img width="1000" height="500" alt="localhost_accommo_Accommosem-4_tusharwork_confirm_booking php_id=2 (1)" src="https://github.com/user-attachments/assets/b7c0a551-214b-40a7-8857-aebcd3a205b1" />
 <img width="1000" height="500" alt="localhost_accommo_Accommosem-4_tusharwork_pay_status php_order=ORD_107318740" src="https://github.com/user-attachments/assets/66f38746-0beb-440f-a3ba-edfae5721194" />
 
 
-
-**Admin dashboard*
+---
+**Admin dashboard**
+---
 <img width="1000" height="500" alt="localhost_accommo_Accommosem-4_tusharwork_admin_dashboard php" src="https://github.com/user-attachments/assets/5c412784-f5e3-43f7-a0ef-83d2340bc96e" />
 
