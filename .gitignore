@@ -1,0 +1,13 @@
+# PHP / project
+vendor/
+dompdf/
+sendgrid/
+razorpay/razorpay-php/
+*.env
+*.log
+uploads/
+node_modules/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
