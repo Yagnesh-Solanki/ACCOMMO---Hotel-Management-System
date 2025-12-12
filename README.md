@@ -27,7 +27,7 @@ Accommosem is a professional PHP accommodation booking platform with a guest boo
 ## Screenshots
 
 ![Home - Rooms listing]
-<img width="2022" height="1668" alt="localhost_accommo_Accommosem-4_tusharwork_index php (1)" src="https://github.com/user-attachments/assets/e902dfbc-2113-40d9-8c93-207c8f80e57a" />
+<img width="800" height="600" alt="localhost_accommo_Accommosem-4_tusharwork_index php (1)" src="https://github.com/user-attachments/assets/e902dfbc-2113-40d9-8c93-207c8f80e57a" />
 
 ![Room details](docs/screenshots/room-details.png)
 ![Booking flow](docs/screenshots/booking-flow.png)
